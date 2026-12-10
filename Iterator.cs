@@ -6,7 +6,7 @@ namespace CSPractice
 {
     public class Iterator
     {
-      
+
         public static void Count()
         {
             int i = 0;
@@ -55,7 +55,7 @@ namespace CSPractice
             Console.WriteLine();
 
 
-            for (int i = max; i >= 1 ; i--)
+            for (int i = max; i >= 1; i--)
             {
                 for (int j = 0; j < i; j++)
                 {
@@ -88,7 +88,7 @@ namespace CSPractice
 
             //}
 
-       
+
         }
 
         public static void ShowStar()
@@ -155,7 +155,7 @@ namespace CSPractice
                     {
                         Console.Write("*");
                     }
-                    else if (i > 2 && distance >= i - 2 && distance <= 2)
+                    else if (i  >= i - 2 && distance <= 2)
                     {
                         Console.Write("*");
                     }
