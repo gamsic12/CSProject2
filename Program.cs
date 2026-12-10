@@ -71,6 +71,6 @@ namespace CSPractice
 		//Character madLife = new Character(1200, 5);
 
 		//hideOnBush.ShowStatus();
-		//madLife.ShowStatus();
+		//madLife.ShowStatus();fdfd
 	}
 }
